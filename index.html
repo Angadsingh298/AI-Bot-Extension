@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Chatbot Extension</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <style>
+    /* Background */
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #6fb1fc, #4364f7, #3f5efb);
+      background-size: 300% 300%;
+      animation: gradientShift 12s ease infinite;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* White Card */
+    .container {
+      text-align: center;
+      max-width: 700px;
+      width: 90%;
+      padding: 40px 30px;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+      animation: fadeUp 0.8s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Logo */
+    img.logo {
+      width: 110px;
+      margin-bottom: 15px;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    /* Text */
+    h1 {
+      margin-bottom: 15px;
+      font-size: 2.2rem;
+      color: #0056b3;
+    }
+
+    p {
+      font-size: 17px;
+      margin-bottom: 30px;
+      line-height: 1.6;
+      color: #444;
+    }
+
+    /* Download Button */
+    a.download-btn {
+      display: inline-block;
+      padding: 16px 34px;
+      background: linear-gradient(45deg, #00c6ff, #0072ff);
+      color: white;
+      text-decoration: none;
+      border-radius: 14px;
+      font-size: 18px;
+      font-weight: bold;
+      transition: all 0.25s;
+      box-shadow: 0 4px 12px rgba(0, 114, 255, 0.3);
+    }
+
+    a.download-btn:hover {
+      transform: translateY(-3px) scale(1.05);
+      box-shadow: 0 8px 20px rgba(0, 114, 255, 0.5);
+    }
+
+    /* Instructions */
+    .instructions {
+      margin-top: 40px;
+      text-align: left;
+    }
+
+    .instructions h3 {
+      color: #0056b3;
+      margin-bottom: 15px;
+    }
+
+    .step {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 15px;
+      gap: 12px;
+    }
+
+    .step-icon {
+      background: #0072ff;
+      color: #fff;
+      font-weight: bold;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    }
+
+    .step-text {
+      flex: 1;
+      color: #333;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      h1 { font-size: 1.8rem; }
+      p { font-size: 15px; }
+      a.download-btn { font-size: 16px; padding: 12px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="logo.png" alt="Extension Logo" class="logo">
+    <h1>AI Chatbot Extension</h1>
+    <p>
+      Chat with an AI expert on any topic directly inside Chrome.  
+      Save your API key, choose a topic, and start chatting instantly.
+    </p>
+    <a href="AIChatbotExtension.zip" class="download-btn">⬇ Download Extension</a>
+
+    <div class="instructions">
+      <h3>📌 How to Install</h3>
+      <div class="step">
+        <div class="step-icon">1</div>
+        <div class="step-text">Download and unzip the <b>AIChatbotExtension.zip</b> file.</div>
+      </div>
+      <div class="step">
+        <div class="step-icon">2</div>
+        <div class="step-text">Open Google Chrome and go to <b>chrome://extensions/</b>.</div>
+      </div>
+      <div class="step">
+        <div class="step-icon">3</div>
+        <div class="step-text">Turn on <b>Developer mode</b> (toggle in the top right corner).</div>
+      </div>
+      <div class="step">
+        <div class="step-icon">4</div>
+        <div class="step-text">Click <b>Load unpacked</b> and select the unzipped folder.</div>
+      </div>
+      <div class="step">
+        <div class="step-icon">5</div>
+        <div class="step-text">The AI Chatbot Extension will now appear in your browser 🎉</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
